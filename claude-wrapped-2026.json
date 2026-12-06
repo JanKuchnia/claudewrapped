@@ -1,0 +1,642 @@
+{
+  "version": 1,
+  "year": 2026,
+  "name": "JanKuchnia",
+  "generatedAt": "2026-12-04T12:01:06.340Z",
+  "coverage": {
+    "firstDay": "2026-02-04",
+    "lastDay": "2026-12-04",
+    "codeFirstDay": "2026-10-19",
+    "partial": true,
+    "fromHistoryDays": 3,
+    "files": 497,
+    "chat": true
+  },
+  "totals": {
+    "sessions": 739,
+    "prompts": 3897,
+    "replies": 8112,
+    "activeHours": 174,
+    "minutes": 10428,
+    "claudeHours": 173,
+    "activeDays": 167,
+    "longestStreak": 41,
+    "streakEnd": "2026-12-04",
+    "tokens": 717904845,
+    "input": 76822,
+    "output": 4922837,
+    "cacheRead": 684790984,
+    "cacheWrite": 28114202,
+    "claudeWords": 841533,
+    "promptWords": 563546,
+    "linesWritten": 17170,
+    "filesTouched": 170,
+    "subagents": 67,
+    "commits": 249,
+    "pushes": 160,
+    "webSearches": 146,
+    "webFetches": 23,
+    "toolCalls": 6359,
+    "projects": 66,
+    "versions": 19,
+    "medianSessionMin": 2,
+    "chats": 311,
+    "codeSessions": 422
+  },
+  "chat": {
+    "conversations": 311,
+    "messages": 5437,
+    "artifacts": 43,
+    "attachments": 746,
+    "webSearches": 112,
+    "projects": 0,
+    "longest": {
+      "name": "Homelab setup inventory",
+      "messages": 302,
+      "date": "2026-04-06"
+    },
+    "firstDay": "2026-02-04",
+    "lastDay": "2026-12-04"
+  },
+  "value": {
+    "usd": 249,
+    "perActiveDay": 7.79,
+    "topPct": null,
+    "benchmark": "Anthropic: about $13 per developer per active day, under $30 for 90% of users"
+  },
+  "models": [
+    {
+      "name": "Opus 5.5",
+      "family": "opus",
+      "msgs": 2933,
+      "tokens": 393491555,
+      "output": 1883539,
+      "usd": 167,
+      "share": 0.48680497925311206
+    },
+    {
+      "name": "Sonnet 5.5",
+      "family": "sonnet",
+      "msgs": 2844,
+      "tokens": 312287404,
+      "output": 1811347,
+      "usd": 81,
+      "share": 0.47203319502074687
+    },
+    {
+      "name": "Haiku 5.5",
+      "family": "haiku",
+      "msgs": 248,
+      "tokens": 12125886,
+      "output": 1227951,
+      "usd": 1,
+      "share": 0.04116182572614108
+    }
+  ],
+  "projects": [
+    {
+      "name": "Claude app chats",
+      "hours": 109.4,
+      "sessions": 311,
+      "prompts": 2509
+    },
+    {
+      "name": "gruzmaps",
+      "hours": 15.3,
+      "sessions": 43,
+      "prompts": 292
+    },
+    {
+      "name": "geodeta",
+      "hours": 10.9,
+      "sessions": 53,
+      "prompts": 185
+    },
+    {
+      "name": "dashboard-dudka",
+      "hours": 10.7,
+      "sessions": 21,
+      "prompts": 170
+    },
+    {
+      "name": "bosta",
+      "hours": 3.6,
+      "sessions": 9,
+      "prompts": 46
+    }
+  ],
+  "skills": [
+    {
+      "name": "ponytail:ponytail-audit",
+      "count": 5
+    },
+    {
+      "name": "superpowers:brainstorming",
+      "count": 4
+    },
+    {
+      "name": "hallmark",
+      "count": 4
+    },
+    {
+      "name": "design-taste-frontend",
+      "count": 4
+    },
+    {
+      "name": "frontend-design:frontend-design",
+      "count": 4
+    }
+  ],
+  "slash": [
+    {
+      "name": "advisor",
+      "count": 8
+    },
+    {
+      "name": "reload-plugins",
+      "count": 7
+    },
+    {
+      "name": "research",
+      "count": 6
+    },
+    {
+      "name": "reload-skills",
+      "count": 5
+    },
+    {
+      "name": "frontend-design:frontend-design",
+      "count": 4
+    }
+  ],
+  "tools": [
+    {
+      "name": "Bash",
+      "count": 3403
+    },
+    {
+      "name": "MCP",
+      "count": 1425
+    },
+    {
+      "name": "Read",
+      "count": 744
+    },
+    {
+      "name": "Edit",
+      "count": 244
+    },
+    {
+      "name": "Write",
+      "count": 151
+    },
+    {
+      "name": "ToolSearch",
+      "count": 85
+    },
+    {
+      "name": "SubagentHandback",
+      "count": 72
+    },
+    {
+      "name": "Agent",
+      "count": 67
+    }
+  ],
+  "mcp": [
+    {
+      "name": "ccd_turn",
+      "count": 618
+    },
+    {
+      "name": "Claude_Browser",
+      "count": 448
+    },
+    {
+      "name": "stitch",
+      "count": 150
+    },
+    {
+      "name": "supabase",
+      "count": 70
+    },
+    {
+      "name": "firecrawl",
+      "count": 36
+    }
+  ],
+  "agentTypes": [
+    {
+      "name": "general-purpose",
+      "count": 42
+    },
+    {
+      "name": "business-researcher",
+      "count": 7
+    },
+    {
+      "name": "agy",
+      "count": 5
+    },
+    {
+      "name": "Explore",
+      "count": 3
+    },
+    {
+      "name": "brand-voice-analyst",
+      "count": 3
+    }
+  ],
+  "langs": [
+    {
+      "name": "Markdown",
+      "count": 577,
+      "share": 0.33703271028037385
+    },
+    {
+      "name": "PHP",
+      "count": 556,
+      "share": 0.3247663551401869
+    },
+    {
+      "name": "JavaScript",
+      "count": 180,
+      "share": 0.10514018691588785
+    },
+    {
+      "name": "TypeScript",
+      "count": 101,
+      "share": 0.05899532710280374
+    },
+    {
+      "name": "HTML",
+      "count": 93,
+      "share": 0.054322429906542055
+    },
+    {
+      "name": "SQL",
+      "count": 36,
+      "share": 0.02102803738317757
+    },
+    {
+      "name": "JSON",
+      "count": 33,
+      "share": 0.019275700934579438
+    },
+    {
+      "name": "CSS",
+      "count": 30,
+      "share": 0.017523364485981307
+    }
+  ],
+  "useCases": [
+    {
+      "name": "Everything else",
+      "sessions": 206,
+      "prompts": 1065,
+      "share": 0.27413127413127414
+    },
+    {
+      "name": "DevOps & setup",
+      "sessions": 84,
+      "prompts": 692,
+      "share": 0.17812097812097813
+    },
+    {
+      "name": "Building apps & sites",
+      "sessions": 141,
+      "prompts": 655,
+      "share": 0.16859716859716858
+    },
+    {
+      "name": "Fixing bugs",
+      "sessions": 73,
+      "prompts": 361,
+      "share": 0.09292149292149292
+    },
+    {
+      "name": "Research & learning",
+      "sessions": 43,
+      "prompts": 257,
+      "share": 0.06615186615186615
+    },
+    {
+      "name": "Writing & content",
+      "sessions": 57,
+      "prompts": 235,
+      "share": 0.06048906048906049
+    },
+    {
+      "name": "Design & media",
+      "sessions": 51,
+      "prompts": 205,
+      "share": 0.05276705276705277
+    },
+    {
+      "name": "Testing & review",
+      "sessions": 34,
+      "prompts": 203,
+      "share": 0.05225225225225225
+    }
+  ],
+  "clock": {
+    "hours": [
+      252,
+      83,
+      66,
+      19,
+      0,
+      0,
+      1,
+      0,
+      43,
+      109,
+      224,
+      218,
+      399,
+      404,
+      148,
+      101,
+      126,
+      158,
+      132,
+      113,
+      301,
+      337,
+      333,
+      330
+    ],
+    "peakHour": 13,
+    "peakLabel": "1 PM",
+    "label": "Afternoon Grinder"
+  },
+  "weekdays": [
+    481,
+    704,
+    300,
+    666,
+    799,
+    632,
+    315
+  ],
+  "heat": {
+    "2026-02-04": 1,
+    "2026-02-05": 12,
+    "2026-02-06": 7,
+    "2026-02-07": 30,
+    "2026-02-09": 2,
+    "2026-02-10": 7,
+    "2026-02-11": 4,
+    "2026-02-12": 1,
+    "2026-02-16": 2,
+    "2026-02-17": 11,
+    "2026-02-18": 53,
+    "2026-02-19": 2,
+    "2026-02-20": 2,
+    "2026-02-23": 7,
+    "2026-02-24": 9,
+    "2026-02-26": 32,
+    "2026-02-27": 44,
+    "2026-03-02": 55,
+    "2026-03-03": 43,
+    "2026-03-04": 47,
+    "2026-03-05": 4,
+    "2026-03-06": 9,
+    "2026-03-09": 1,
+    "2026-03-11": 37,
+    "2026-03-12": 108,
+    "2026-03-13": 18,
+    "2026-03-15": 1,
+    "2026-03-16": 7,
+    "2026-03-17": 3,
+    "2026-03-18": 83,
+    "2026-03-19": 22,
+    "2026-03-20": 61,
+    "2026-03-22": 6,
+    "2026-03-23": 21,
+    "2026-03-24": 2,
+    "2026-04-03": 8,
+    "2026-04-05": 73,
+    "2026-04-06": 27,
+    "2026-04-07": 52,
+    "2026-04-08": 85,
+    "2026-04-09": 9,
+    "2026-04-10": 41,
+    "2026-04-11": 13,
+    "2026-04-12": 2,
+    "2026-04-13": 34,
+    "2026-04-15": 10,
+    "2026-04-16": 2,
+    "2026-04-17": 4,
+    "2026-04-18": 2,
+    "2026-04-20": 4,
+    "2026-04-24": 1,
+    "2026-04-25": 4,
+    "2026-04-26": 56,
+    "2026-04-27": 6,
+    "2026-04-28": 1,
+    "2026-05-20": 8,
+    "2026-05-21": 23,
+    "2026-05-23": 2,
+    "2026-05-24": 31,
+    "2026-05-26": 5,
+    "2026-05-28": 6,
+    "2026-06-02": 17,
+    "2026-06-04": 9,
+    "2026-06-05": 7,
+    "2026-06-09": 3,
+    "2026-06-10": 1,
+    "2026-06-12": 1,
+    "2026-06-18": 3,
+    "2026-06-22": 2,
+    "2026-07-02": 12,
+    "2026-07-03": 1,
+    "2026-07-04": 1,
+    "2026-07-05": 14,
+    "2026-07-09": 22,
+    "2026-07-10": 13,
+    "2026-07-15": 6,
+    "2026-07-19": 3,
+    "2026-07-20": 1,
+    "2026-07-27": 5,
+    "2026-08-04": 14,
+    "2026-08-06": 1,
+    "2026-08-11": 5,
+    "2026-08-12": 15,
+    "2026-08-15": 2,
+    "2026-08-20": 21,
+    "2026-08-21": 2,
+    "2026-08-27": 20,
+    "2026-08-28": 22,
+    "2026-09-02": 19,
+    "2026-09-10": 8,
+    "2026-09-11": 6,
+    "2026-09-12": 8,
+    "2026-09-14": 9,
+    "2026-09-15": 1,
+    "2026-09-16": 3,
+    "2026-09-17": 22,
+    "2026-09-18": 2,
+    "2026-09-19": 7,
+    "2026-09-20": 4,
+    "2026-09-21": 64,
+    "2026-09-23": 1,
+    "2026-09-24": 32,
+    "2026-09-25": 35,
+    "2026-09-27": 7,
+    "2026-09-28": 19,
+    "2026-09-29": 3,
+    "2026-09-30": 9,
+    "2026-10-01": 14,
+    "2026-10-02": 7,
+    "2026-10-04": 4,
+    "2026-10-05": 4,
+    "2026-10-06": 7,
+    "2026-10-08": 16,
+    "2026-10-09": 6,
+    "2026-10-10": 44,
+    "2026-10-12": 15,
+    "2026-10-13": 2,
+    "2026-10-14": 1,
+    "2026-10-15": 3,
+    "2026-10-16": 2,
+    "2026-10-17": 9,
+    "2026-10-18": 3,
+    "2026-10-19": 5,
+    "2026-10-20": 11,
+    "2026-10-21": 72,
+    "2026-10-22": 17,
+    "2026-10-25": 36,
+    "2026-10-26": 97,
+    "2026-10-27": 23,
+    "2026-10-28": 69,
+    "2026-10-29": 18,
+    "2026-10-30": 14,
+    "2026-10-31": 41,
+    "2026-11-01": 16,
+    "2026-11-02": 1,
+    "2026-11-03": 26,
+    "2026-11-04": 22,
+    "2026-11-05": 66,
+    "2026-11-06": 73,
+    "2026-11-07": 26,
+    "2026-11-08": 14,
+    "2026-11-09": 36,
+    "2026-11-10": 2,
+    "2026-11-11": 20,
+    "2026-11-12": 47,
+    "2026-11-13": 92,
+    "2026-11-14": 37,
+    "2026-11-15": 13,
+    "2026-11-16": 48,
+    "2026-11-17": 33,
+    "2026-11-18": 8,
+    "2026-11-19": 181,
+    "2026-11-20": 45,
+    "2026-11-21": 8,
+    "2026-11-22": 5,
+    "2026-11-23": 117,
+    "2026-11-24": 4,
+    "2026-11-25": 5,
+    "2026-11-26": 17,
+    "2026-11-27": 54,
+    "2026-11-28": 81,
+    "2026-11-29": 193,
+    "2026-11-30": 115,
+    "2026-12-01": 16,
+    "2026-12-02": 88,
+    "2026-12-03": 49,
+    "2026-12-04": 56
+  },
+  "biggestDay": {
+    "date": "2026-11-29",
+    "prompts": 193,
+    "hours": 7.7,
+    "claudeHours": 8.3,
+    "sessions": 42
+  },
+  "longestSession": {
+    "project": "Claude app chats",
+    "minutes": 353,
+    "date": "2026-04-06",
+    "prompts": 143
+  },
+  "receipts": {
+    "absolutelyRight": 0,
+    "greatQuestion": 5,
+    "please": 35,
+    "thanks": 51,
+    "sorry": 4,
+    "swears": 4,
+    "pushback": 46,
+    "interrupts": 52,
+    "allCaps": 3,
+    "questions": 772,
+    "wow": 6
+  },
+  "firstPrompt": {
+    "date": "2026-02-04",
+    "text": "AI Agent templates with Skills, Agents, and Workflows Quick Install ``` npx @vudovn/ag-kit init ``` Or install globally: ``` npm install -g @vudovn/ag-kit ag-ki",
+    "project": "the Claude app"
+  },
+  "entrypoints": {
+    "cli": 519,
+    "claude-desktop": 653,
+    "t3-code": 31,
+    "sdk-cli": 86,
+    "sdk-ts": 87,
+    "claude.ai": 2509
+  },
+  "personality": {
+    "key": "toolsmith",
+    "name": "The Toolsmith",
+    "tagline": "You built the tools that build the things.",
+    "desc": "Skills, slash commands, and connectors run your workflow. You have turned Claude into your own custom machine.",
+    "colors": [
+      "#7B2FF7",
+      "#F72585"
+    ],
+    "runnerUp": "The Explorer",
+    "code": "BSOQ",
+    "legend": [
+      {
+        "letter": "B",
+        "word": "Builder",
+        "line": "You write more than you read."
+      },
+      {
+        "letter": "S",
+        "word": "Solo",
+        "line": "You and Claude, one on one."
+      },
+      {
+        "letter": "O",
+        "word": "Owl",
+        "line": "You peak late."
+      },
+      {
+        "letter": "Q",
+        "word": "Quick",
+        "line": "Short, sharp sessions."
+      }
+    ],
+    "traits": [
+      {
+        "label": "Builder",
+        "value": 0.3302675585284281
+      },
+      {
+        "label": "Night owl",
+        "value": 0.36438285860918657
+      },
+      {
+        "label": "Delegator",
+        "value": 0.030468394724874944
+      },
+      {
+        "label": "Marathoner",
+        "value": 0.022222222222222223
+      }
+    ]
+  }
+}
